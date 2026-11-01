@@ -1,0 +1,21 @@
+# ---- Hexo 生成产物 / 缓存 ----
+public/
+.deploy_git/
+db.json
+
+# ---- 依赖 ----
+node_modules/
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+*.log
+
+# ---- 第三方主题克隆（themes/fluid 是本地定制版，正常纳入版本控制）----
+themes/Anatolo/
+themes/Hacker/
+themes/maupassant/
+themes/one-paper/
+themes/oranges/
+themes/polarbear/
+themes/yilia/
