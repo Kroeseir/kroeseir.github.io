@@ -11,7 +11,7 @@ tags: videos
 
 ### 0001 神秘前摇
  二班心脏最大之人？ && 或许是最好的节目之一（我去你这音响能放动画片怎么不早点告诉我）
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226162958_0003_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -19,7 +19,7 @@ tags: videos
   
 ### 0004 开场主持
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226171355_0004_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -27,7 +27,7 @@ tags: videos
 
 ### 0005 《永不失联的爱》
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226171547_0005_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -35,7 +35,7 @@ tags: videos
 
 ### 00067
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226172107_0006-0007_D_concat_1080p.mp4" type="video/mp4">
 </video>
 
@@ -43,7 +43,7 @@ tags: videos
 
 ### 0008 《18岁》
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226173157_0008_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -53,7 +53,7 @@ tags: videos
 
 #### 0010 这啥博弈？
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226174211_0010_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -61,7 +61,7 @@ tags: videos
 
 #### 0012 退？
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226174630_0012_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -74,7 +74,7 @@ lkm拒绝公开，空悲切
 
 #### 0014 巴巴博弈
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226174750_0014_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -82,7 +82,7 @@ lkm拒绝公开，空悲切
 
 #### 0015 转~
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226174821_0015_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -90,7 +90,7 @@ lkm拒绝公开，空悲切
 
 #### 0017 k202最直白二人
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226175102_0017_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -103,7 +103,7 @@ lkm拒绝公开，空悲切
 
 #### 0020 爱你无需多盐
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226175324_0020_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -113,7 +113,7 @@ lkm拒绝公开，空悲切
 
 #### 0022 抢椅子是个好游戏（也许lmj不这么认为）
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226175444_0022_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -121,7 +121,7 @@ lkm拒绝公开，空悲切
 
 #### 0023 试图迎娶……
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226175605_0023_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -134,7 +134,7 @@ lmj拒绝公开，空悲切
 
 ### 0027 舞蹈串烧
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226180303_0027_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -142,7 +142,7 @@ lmj拒绝公开，空悲切
 
 ### 0028 舞蹈
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226180714_0028_D_trim_1080p.mp4" type="video/mp4">
 </video>
 
@@ -150,7 +150,7 @@ lmj拒绝公开，空悲切
 
 ### 0030 保卫阿非利加
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226182544_0030_D_1080p.mp4" type="video/mp4">
 </video>
 zys别捣蛋
@@ -160,7 +160,7 @@ zys别捣蛋
 
 ### 0035 荆轲刺秦秦刺轲荆
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226184510_0035_D_1080p.mp4" type="video/mp4">
 </video>
 zys别捣蛋+10086
@@ -169,7 +169,7 @@ zys别捣蛋+10086
 
 ### 0036 安排之外？ ~~捣蛋鬼~~纯享版
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226185648_0036_D_1080p.mp4" type="video/mp4">
 </video>
 
@@ -177,7 +177,7 @@ zys别捣蛋+10086
 
 ### 0037 落点
 
-<video controls preload="metadata" style="width:100%;max-width:960px">
+<video controls preload="none" style="width:100%;max-width:960px">
   <source src="https://github.com/Kroeseir/kroeseir.github.io/releases/download/media/DJI_20261226190120_0037_D_1080p.mp4" type="video/mp4">
 </video>
 
